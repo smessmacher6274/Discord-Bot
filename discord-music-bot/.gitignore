@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+audio/
+catalog.json
+.tmp/
+tools/
+bot.pid
+bot.*.log
+exports/
+.env.*
+!.env.example
+tests/tmp*/
+*.pyc
+data/

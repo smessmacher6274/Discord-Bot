@@ -1,0 +1,16 @@
+Suggestions:
+
+1. have a show or hide toggle for skills 
+1.5 Non d20
+2. Better youtube search optimize query time as well as retries avoid music videos
+3. Maps password protected https
+
+5. Roll time will create a turn timer
+6. Turn timer start, pause, skip, etc
+7. Review guns
+8. Shinobi tracker auto when rolled 
+
+Efficiency when building 
+
+9.sign in vs signed in
+10. modifiers on non d20
